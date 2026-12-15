@@ -1,1 +1,1 @@
-"""Data and visualization components for Nepal ForestWatch."""
+"""Data and visualization components for Nepal-FireWatch."""

@@ -28,7 +28,7 @@ def get_fetch_limiter():
 
 
 st.set_page_config(
-    page_title="Nepal ForestWatch",
+    page_title="Nepal-FireWatch",
     page_icon="🌲",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -50,7 +50,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.title("Nepal ForestWatch")
+st.title("Nepal-FireWatch")
 st.caption("Satellite-based active fire monitoring · Nepal")
 
 try:

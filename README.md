@@ -1,4 +1,4 @@
-# Nepal ForestWatch
+# Nepal-FireWatch
 
 A Streamlit dashboard for monitoring NASA FIRMS VIIRS 375 m near-real-time active
 fire detections within Nepal. It supports date, confidence and satellite filters,
